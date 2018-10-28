@@ -12,7 +12,7 @@ This demo will give a step-by-step tutorial of creating a custom ribbon menu but
 - [[Create Project|Step 1]]
 - [[Configure Project|Step 2]]
 - [[Code Solution|Step 3]]
-    - [[My Info Class File|Step 4]]
+    - [[Menu Class File|Step 4]]
     - [[Configuration File|Step 5]]
     - [[Main Source File|Step 6]]
 - [[Build Solution|Step 7]]
