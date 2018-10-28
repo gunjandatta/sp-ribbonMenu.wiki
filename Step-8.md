@@ -1,4 +1,4 @@
-### [[Previous Step|Step 6]]
+### [[Previous Step|Step 7]]
 
 # Build the Solution
 
@@ -12,4 +12,4 @@ From the terminal, run ```npm run build``` to build the project. The typescript 
 
 [[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/packageSolution.png|alt=packageSolution]]
 
-### [[Next Step|Step 8]]
+### [[Next Step|Step 9]]
