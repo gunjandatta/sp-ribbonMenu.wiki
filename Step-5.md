@@ -5,9 +5,9 @@
 By default, the bootstrap menu is hidden. We will update the styling to remove the border and ensure it's visible within the menu.
 
 ```
-.ribbon-menu {
-    border: "none";
-    display: "block";
+.ribbon-menu.dropdown-menu {
+    border: none;
+    display: block;
     position: relative;
 }
 ```
