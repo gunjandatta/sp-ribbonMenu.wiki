@@ -1,6 +1,6 @@
 ### [[Previous Step|Step 3]]
 
-# [myInfo.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/myInfo.ts)
+# [menu.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/myInfo.ts)
 
 The [gd-sprest](https://gunjandatta.github.io) library has Helper components to make SharePoint development easier. We will be using the [Popover](https://gunjandatta.github.io/extras/bs/components/popover) Bootstrap component to display a menu when clicking on the ribbon button.
 
