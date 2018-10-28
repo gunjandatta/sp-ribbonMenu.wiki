@@ -6,7 +6,7 @@ Now that we have built the solution, we'll demo it in SharePoint Online. These s
 
 ## Copy Assets
 
-The custom action's configuration has the ```demoRibbon.js``` file in the ```~site/siteassets``` folder. Copy the file to the site assets folder.
+The custom action's configuration has the ```demoRibbonMenu.js``` file in the ```~site/siteassets``` folder. Copy the file to the site assets folder.
 
 ## Install the Solution
 
@@ -15,20 +15,20 @@ The custom action's configuration has the ```demoRibbon.js``` file in the ```~si
 Press F-12 to access the browser's console. Type the following into the console:
 
 ```
-var s = document.createElement("script"); s.src = "/sites/demo/siteassets/demoRibbon.js"; document.head.appendChild(s);
+var s = document.createElement("script"); s.src = "/sites/demo/siteassets/demoRibbonMenu.js"; document.head.appendChild(s);
 ```
 
-This will load our library and make the ```DemoRibbon``` global variable available.
+This will load our library and make the ```DemoRibbonMenu``` global variable available.
 
 ### Create the Custom Action
 
 Create the custom action by installing the solution.
 
 ```
-DemoRibbon.Configuration.install();
+DemoRibbonMenu.Configuration.install();
 ```
 
-[[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/installSolution.png|alt=install solution]]
+[[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/installSolution.png|alt=install solution]]
 
 ## View Ribbon Button
 
