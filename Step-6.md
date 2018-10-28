@@ -1,4 +1,4 @@
-### [[Previous Step|Step 4]]
+### [[Previous Step|Step 5]]
 
 # [cfg.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonMenu/master/src/cfg.ts)
 
@@ -35,4 +35,4 @@ export const Configuration = Helper.SPConfig({
 });
 ```
 
-### [[Next Step|Step 6]]
+### [[Next Step|Step 7]]
