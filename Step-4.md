@@ -41,6 +41,7 @@ export const Menu = () => {
             content: () => {
                 // Create the menu
                 let menu = Components.Dropdown({
+                    className: "ribbon-menu",
                     menuOnly: true,
                     items: [
                         {
