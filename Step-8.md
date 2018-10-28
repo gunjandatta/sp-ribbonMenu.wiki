@@ -1,0 +1,51 @@
+### [[Previous Step|Step 7]]
+
+# Demo
+
+Now that we have built the solution, we'll demo it in SharePoint Online. These solutions are designed to work in SP 2013 and SharePoint Online Classic Pages only. For modern pages, you will need to use a SPFx project. Make sure you view the site in "Classic Mode".
+
+## Copy Assets
+
+The custom action's configuration has the ```demoRibbon.js``` file in the ```~site/siteassets``` folder. Copy the file to the site assets folder.
+
+## Install the Solution
+
+### Load the Library
+
+Press F-12 to access the browser's console. Type the following into the console:
+
+```
+var s = document.createElement("script"); s.src = "/sites/demo/siteassets/demoRibbon.js"; document.head.appendChild(s);
+```
+
+This will load our library and make the ```DemoRibbon``` global variable available.
+
+### Create the Custom Action
+
+Create the custom action by installing the solution.
+
+```
+DemoRibbon.Configuration.install();
+```
+
+[[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/installSolution.png|alt=install solution]]
+
+## View Ribbon Button
+
+After refreshing the page, the ```My Info``` ribbon link will be available.
+
+[[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/ribbonButton.png|alt=ribbon button]]
+
+Clicking on the link will display a loading dialog, and then the user's information.
+
+[[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/menu.png|alt=menu]]
+
+## Uninstall the solution
+
+To uninstall the solution, simply run the following:
+
+```
+DemoRibbonMenu.Configuration.uninstall();
+```
+
+[[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/uninstallSolution.png|alt=uninstall solution]]
