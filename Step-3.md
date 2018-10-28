@@ -11,7 +11,7 @@ Now that we have created and configured the project, it's time for the fun stuff
 - [[src/cfg.ts|Step 6]] - The configuration file for the project assets.
 - [[src/index.ts|Step 7]] - The main source file for the project.
 
-### Menu Class
+### Menu Component
 
 Generates the ribbon button link, and displays a menu when clicking on it.
 
