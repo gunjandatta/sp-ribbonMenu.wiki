@@ -30,13 +30,13 @@ DemoRibbonMenu.Configuration.install();
 
 [[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/installSolution.png|alt=install solution]]
 
-## View Ribbon Button
+## View Ribbon Menu Button
 
-After refreshing the page, the ```My Info``` ribbon link will be available.
+After refreshing the page, the ```Menu``` ribbon link will be available.
 
 [[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/ribbonButton.png|alt=ribbon button]]
 
-Clicking on the link will display a loading dialog, and then the user's information.
+Clicking on the link will display the menu.
 
 [[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/menu.png|alt=menu]]
 
