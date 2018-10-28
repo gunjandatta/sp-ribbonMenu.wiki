@@ -59,4 +59,14 @@ npm i --save-dev webpack webpack-cli ts-loader babel-loader
 
 [[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/installWebpack.png|alt=install webpack]]
 
+##### SASS
+
+We will be using SASS to define the styling for the menu. We will use plugins to pass the files to babel through the webpack configuration file, created in the next step.
+
+```
+npm i --save-dev style-loader css-loader sass-loader node-sass
+```
+
+[[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/installSASS.png|alt=install sass]]
+
 ### [[Next Step|Step 2]]
