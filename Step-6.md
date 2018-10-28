@@ -8,7 +8,7 @@ The main source file will create the global variable for this project.
 
 ```
 import { Configuration } from "./cfg";
-import { MyInfo } from "./myInfo";
+import { Menu } from "./menu";
 ```
 
 ## Global Variable
@@ -17,7 +17,7 @@ We will create a global variable for the configuration.
 
 ```
 // Create a global variable for the configuration
-window["DemoRibbon"] = { Configuration };
+window["DemoRibbonMenu"] = { Configuration };
 ```
 
 ## Create Ribbon Button
@@ -27,8 +27,8 @@ Since the custom action loads this library, we'll want to create an instance of 
 ```
 // Wait for the page to be loaded
 window.addEventListener("load", () => {
-    // Create an instance of the ribbon
-    MyInfo();
+    // Create an instance of the ribbon menu
+    Menu();
 });
 ```
 
