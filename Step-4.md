@@ -22,8 +22,8 @@ The 'My Info' component will create the ribbon link. When clicked, the user's in
 export const Menu = () => {
     // Create the ribbon button
     let elMenu = Helper.RibbonLink({
-        id: "myInfo",
-        title: "My Info"
+        id: "menu",
+        title: "Menu"
     });
 
     // Render the popover menu
