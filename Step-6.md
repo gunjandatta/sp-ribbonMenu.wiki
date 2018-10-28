@@ -9,7 +9,7 @@ The main source file will create the global variable for this project.
 ```
 import { Configuration } from "./cfg";
 import { Menu } from "./menu";
-import "./ribbonMenu.scss";
+import "./styles.scss";
 ```
 
 ## Global Variable
