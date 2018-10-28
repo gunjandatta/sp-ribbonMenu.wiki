@@ -10,9 +10,9 @@ Now that we have created and configured the project, it's time for the fun stuff
 - [[src/cfg.ts|Step 5]] - The configuration file for the project assets.
 - [[src/index.ts|Step 6]] - The main source file for the project.
 
-### My Info Class
+### Menu Class
 
-We will create the "My Information" class, which is used to create the ribbon link.
+We will create the "Menu" class, which is used to display the menu items.
 
 ### Configuration File
 
