@@ -7,7 +7,7 @@ The [gd-sprest](https://gunjandatta.github.io) library has Helper components to 
 ## Import the Components
 
 ```
-import { Helper, Web } from "gd-sprest";
+import { Helper } from "gd-sprest";
 import { Components } from "gd-sprest-bs";
 ```
 
@@ -17,36 +17,55 @@ The 'My Info' component will create the ribbon link. When clicked, the user's in
 
 ```
 /**
- * My Info
+ * Menu
  */
-export const MyInfo = () => {
+export const Menu = () => {
     // Create the ribbon button
-    Helper.RibbonLink({
+    let elMenu = Helper.RibbonLink({
         id: "myInfo",
-        title: "My Info",
-        onClick: () => {
-            // Display a loading dialog
-            Helper.SP.ModalDialog.showWaitScreenWithNoClose("Loading Your Info...");
+        title: "My Info"
+    });
 
-            // Get the current user's information
-            Web().CurrentUser().execute(userInfo => {
-                // Create the element to contain the user information
-                let elUserInfo = document.createElement("div");
-                elUserInfo.innerHTML = [
-                    '<h1>' + userInfo["Title"] + '</h1>',
-                    '<h3>Email Address: ' + userInfo.Email + '</h3>',
-                    '<h3>Site Admin: ' + (userInfo.IsSiteAdmin ? "Yes" : "No") + '</h3>'
-                ].join('\n');
-
-                // Close the loading dialog
-                Helper.SP.ModalDialog.commonModalDialogClose();
-
-                // Display the user's information in a modal dialog
-                Helper.SP.ModalDialog.showModalDialog({
-                    title: "My Information",
-                    html: elUserInfo
+    // Render the popover menu
+    Components.Popover({
+        // Target the menu ribbon element
+        target: elMenu,
+        // Display the popover under the element
+        type: Components.PopoverTypes.Bottom,
+        // Reference the Bootstrap popover for additional details of popover options
+        options: {
+            // Must set this flag, since we are rendering html
+            html: true,
+            // Hide the menu when clicking outside of it
+            trigger: "focus",
+            content: () => {
+                // Create the menu
+                let menu = Components.Dropdown({
+                    menuOnly: true,
+                    items: [
+                        {
+                            text: "My First Link",
+                            href: "#"
+                        },
+                        {
+                            isDivider: true
+                        },
+                        {
+                            isHeader: true,
+                            text: "Click Events"
+                        },
+                        {
+                            text: "Alert",
+                            onClick: () => {
+                                alert("This is an alert");
+                            }
+                        }
+                    ]
                 });
-            });
+
+                // Return the menu element
+                return menu.el;
+            }
         }
     });
 }
