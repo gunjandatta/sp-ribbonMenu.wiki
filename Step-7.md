@@ -1,4 +1,4 @@
-### [[Previous Step|Step 5]]
+### [[Previous Step|Step 6]]
 
 # [index.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/index.ts)
 
@@ -33,4 +33,4 @@ window.addEventListener("load", () => {
 });
 ```
 
-### [[Next Step|Step 7]]
+### [[Next Step|Step 8]]
