@@ -7,8 +7,9 @@ Now that we have created and configured the project, it's time for the fun stuff
 ## Source Code
 
 - [[src/menu.ts|Step 4]] - The "Menu" component.
-- [[src/cfg.ts|Step 5]] - The configuration file for the project assets.
-- [[src/index.ts|Step 6]] - The main source file for the project.
+- [[src/styles.scss|Step 5]] - The "Menu" component.
+- [[src/cfg.ts|Step 6]] - The configuration file for the project assets.
+- [[src/index.ts|Step 7]] - The main source file for the project.
 
 ### Menu Class
 
