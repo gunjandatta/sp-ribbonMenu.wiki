@@ -13,14 +13,14 @@ Now that we have created and configured the project, it's time for the fun stuff
 
 ### Menu Class
 
-We will create the "Menu" class, which is used to display the menu items.
+Generates the ribbon button link, and displays a menu when clicking on it.
 
 ### Configuration File
 
-The configuration file will contain the logic for adding/removing the custom action.
+Adds/Removes a custom action from the SharePoint web.
 
 ### Main Source
 
-The main source file will combine all of the project files together, into a global variable.
+Creates a global variable.
 
 ### [[Next Step|Step 4]]
