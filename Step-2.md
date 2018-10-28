@@ -52,7 +52,7 @@ module.exports = (env, argv) => {
         // Output information
         output: {
             path: path.resolve(__dirname, "dist"),
-            filename: "demoRibbon" + (isDev ? "" : ".min") + ".js"
+            filename: "demoRibbonMenu" + (isDev ? "" : ".min") + ".js"
         },
 
         // Resolve the file names
