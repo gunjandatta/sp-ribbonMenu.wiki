@@ -13,7 +13,7 @@ import { Components } from "gd-sprest-bs";
 
 ## Create the Component
 
-The 'My Info' component will create the ribbon link. When clicked, the user's information will be pulled from the REST API and displayed in a modal dialog.
+The 'Menu' component will create the ribbon link. When clicked, a menu will be displayed.
 
 ```
 /**
