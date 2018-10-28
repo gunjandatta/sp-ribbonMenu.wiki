@@ -12,7 +12,7 @@ npm init --y
 
 #### Example
 
-[[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/createProject.png|alt=create project]]
+[[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/createProject.png|alt=create project]]
 
 ### Download Libraries
 
@@ -20,14 +20,14 @@ Open the project in VS Code. Press ctrl+` to display the terminal, which will be
 
 #### Required for Solution
 
-We will be using the core [gd-sprest](https://gunjandatta.github.io) library for this solution.
+We will be using the [gd-sprest-bs](https://gunjandatta.github.io/extras/bs) library for this solution.
 
 ##### SharePoint REST Framework
 
 The [gd-sprest](https://gunjandatta.github.io) library is used to interact with the SharePoint REST API. It also contains helper methods to help make development of solutions easier.
 
 ```
-npm i --save gd-sprest
+npm i --save gd-sprest-bs
 ```
 _The 'i' is for "install"_
 _The '--save' will update the package.json file's "dependencies" property._
