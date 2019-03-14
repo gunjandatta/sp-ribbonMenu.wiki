@@ -28,6 +28,8 @@ Create the custom action by installing the solution.
 DemoRibbonMenu.Configuration.install();
 ```
 
+_Note - If you are using IE, the 'Promise' library will need to be included. Reference the [webpack configuration](https://gunjandatta.github.io/dev/webpack) documentation for additional details._
+
 [[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/installSolution.png|alt=install solution]]
 
 ## View Ribbon Menu Button
