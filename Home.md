@@ -2,6 +2,10 @@
 
 This demo will give a step-by-step tutorial of creating a custom ribbon menu button.
 
+[[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/ribbonButton.png|alt=ribbon button]]
+
+[[https://github.com/gunjandatta/sp-ribbonMenu/blob/master/images/menu.png|alt=menu]]
+
 ## Required Tools
 
 - [NodeJS](https://nodejs.org/en/)
