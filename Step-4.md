@@ -7,8 +7,7 @@ The [gd-sprest](https://gunjandatta.github.io) library has Helper components to 
 ## Import the Components
 
 ```
-import { Helper } from "gd-sprest";
-import { Components } from "gd-sprest-bs";
+import { Components, Helper } from "gd-sprest-bs";
 ```
 
 ## Create the Component
